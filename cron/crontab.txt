@@ -1,0 +1,10 @@
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+*/5 * * * * /home/ec2-user/linux-server-automation/scripts/system_monitor.sh
+*/5 * * * * /home/ec2-user/linux-server-automation/scripts/service_monitor.sh
+*/10 * * * * /home/ec2-user/linux-server-automation/scripts/disk_monitor.sh
+0 2 * * * /home/ec2-user/linux-server-automation/scripts/backup.sh
+0 3 * * 0 /home/ec2-user/linux-server-automation/scripts/log_cleanup.sh
+
+
+
