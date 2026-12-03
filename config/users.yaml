@@ -1,0 +1,30 @@
+groups:
+  - name: hr
+    users:
+      - name: mona
+        shell: /bin/bash
+      - name: hany
+        shell: /bin/bash
+  - name: sales 
+    users:
+      - name: omar
+        shell: /bin/bash
+      - name: dina
+        shell: /bin/bash
+  - name: finance
+    users:
+      - name: sara
+        shell: /bin/bash
+      - name: youssef
+        shell: /bin/bash
+  - name: support
+    users:
+      - name: laila
+        shell: /bin/bash
+      - name: tarek
+        shell: /bin/bash
+
+
+
+
+
