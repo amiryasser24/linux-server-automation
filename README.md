@@ -97,3 +97,15 @@ sudo ./scripts/system_monitor.sh
 Runs one script by hand. Test each script manually before adding it to cron.
 
 `yq` must be installed to run `create_users.sh`.
+
+## Screenshots
+
+LVM setup. The full steps are in [docs/lvm-setup.md](docs/lvm-setup.md).
+
+![PV, VG and LV created](docs/screenshots/lvm-01-pv-vg-lv.png)
+
+![Filesystem mounted on /data](docs/screenshots/lvm-02-mounted.png)
+
+![fstab entry and mount test](docs/screenshots/lvm-03-fstab.png)
+
+![Logical Volume extended](docs/screenshots/lvm-04-extended.png)
