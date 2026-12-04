@@ -56,7 +56,7 @@ This takes 6 GB from the pool and names it `lv_data`. The rest of the space is k
 sudo mkfs.xfs /dev/vg_data/lv_data
 sudo mkdir /data
 sudo mount /dev/vg_data/lv_data /data
-lsblk -f
+df -h
 ```
 
 The volume is formatted as XFS and mounted on `/data`.
