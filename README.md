@@ -100,7 +100,9 @@ Runs one script by hand. Test each script manually before adding it to cron.
 
 ## Screenshots
 
-LVM setup. The full steps are in [docs/lvm-setup.md](docs/lvm-setup.md).
+### LVM
+
+The full steps are in [docs/lvm-setup.md](docs/lvm-setup.md).
 
 ![PV, VG and LV created](docs/screenshots/lvm-01-pv-vg-lv.png)
 
@@ -109,3 +111,57 @@ LVM setup. The full steps are in [docs/lvm-setup.md](docs/lvm-setup.md).
 ![fstab entry and mount test](docs/screenshots/lvm-03-fstab.png)
 
 ![Logical Volume extended](docs/screenshots/lvm-04-extended.png)
+
+### Security
+
+SSH uses keys only, with password login and direct root login disabled:
+
+![SSH hardening](docs/screenshots/ssh-01-hardening.png)
+
+SELinux is in Enforcing mode, and the website folder has the correct context so Nginx can read it:
+
+![SELinux enforcing](docs/screenshots/selinux-01-enforcing.png)
+
+The security group allows only SSH (22) and HTTP (80), and both rules are limited to a single IP address:
+
+![Security group](docs/screenshots/security-01-security-group.png)
+
+### Groups, users and Nginx
+
+Groups and department folders. The `s` in the permissions is the setgid bit:
+
+![Groups and permissions](docs/screenshots/users-01-groups-permissions.png)
+
+Users and groups defined in `config/users.yaml`. The file has no passwords:
+
+![users.yaml](docs/screenshots/users-02-yaml.png)
+
+Nginx serving the internal page from the LVM volume:
+
+![Nginx running](docs/screenshots/nginx-01-running.png)
+
+### Monitoring
+
+Logs written by the monitoring scripts, which run from cron:
+
+![Monitoring logs](docs/screenshots/monitoring-01-logs.png)
+
+### Backup, restore and log cleanup
+
+Daily backups on the separate backup disk, created by cron at 02:00:
+
+![Backup archives](docs/screenshots/backup-01-archives.png)
+
+Restore test: an archive was extracted and compared with the original files:
+
+![Restore test](docs/screenshots/backup-02-restore.png)
+
+Log cleanup: compressed copies of the logs and the cleanup log:
+
+![Log cleanup](docs/screenshots/cleanup-01-archives.png)
+
+### Cron
+
+The root crontab with all scheduled jobs:
+
+![Crontab](docs/screenshots/cron-01-crontab.png)
